@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Portfolio - ANUVED N </title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Use Inter font family -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        /* Custom scrollbar for a cleaner look in dark mode */
+        body::-webkit-scrollbar {
+            width: 8px;
+        }
+        body::-webkit-scrollbar-track {
+            background: #111827; /* bg-gray-900 */
+        }
+        body::-webkit-scrollbar-thumb {
+            background-color: #06b6d4; /* cyan-500 */
+            border-radius: 20px;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-100 antialiased">
+
+    <!-- 
+        HEADER & NAVIGATION
+        Sticky header, responsive menu toggle
+    -->
+    <header class="sticky top-0 z-50 bg-gray-900/90 backdrop-blur-sm shadow-xl">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo/Name -->
+                <a href="#hero" class="text-2xl font-extrabold text-cyan-400 hover:text-cyan-300 transition duration-300">
+                    ANUVED N
+                </a>
+                
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#projects" class="text-gray-300 hover:text-cyan-400 transition duration-150">Projects</a>
+                    <a href="#about" class="text-gray-300 hover:text-cyan-400 transition duration-150">About</a>
+                    <a href="#skills" class="text-gray-300 hover:text-cyan-400 transition duration-150">Skills</a>
+                    <a href="#contact" class="px-3 py-1 bg-cyan-600 text-white font-medium rounded-full hover:bg-cyan-500 transition duration-300 shadow-md">Let's Connect</a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-button" class="md:hidden p-2 rounded-lg text-gray-400 hover:text-white focus:outline-none focus:ring-2 focus:ring-cyan-500">
+                    <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-gray-800 border-t border-gray-700">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="#projects" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:bg-gray-700 hover:text-white transition duration-150">Projects</a>
+                <a href="#about" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:bg-gray-700 hover:text-white transition duration-150">About</a>
+                <a href="#skills" class="block px-3 py-2 rounded-md text-base font-medium text-gray-300 hover:bg-gray-700 hover:text-white transition duration-150">Skills</a>
+                <a href="#contact" class="block px-3 py-2 rounded-md text-base font-medium text-white bg-cyan-600 hover:bg-cyan-500 transition duration-150 mt-2">Let's Connect</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- HERO SECTION -->
+        <section id="hero" class="py-24 sm:py-32 lg:py-40 text-center">
+            <p class="text-xl font-medium text-cyan-400 mb-4 tracking-wider uppercase">Digital Marketing Strategist</p>
+            <h1 class="text-5xl sm:text-7xl lg:text-8xl font-black mb-6 leading-tight">
+                Turning Data into <br class="hidden sm:block"> <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 to-teal-500">Revenue Growth.</span>
+            </h1>
+            <p class="max-w-3xl mx-auto text-xl text-gray-400 mb-10">
+                I specialize in full-funnel strategy, performance marketing (PPC & SEO), and crafting data-driven campaigns that consistently outperform industry benchmarks.
+            </p>
+            <div class="flex justify-center space-x-4">
+                <a href="#projects" class="px-8 py-3 text-lg font-semibold bg-cyan-600 text-white rounded-xl shadow-lg hover:bg-cyan-500 transition duration-300 transform hover:scale-105">
+                    View Case Studies
+                </a>
+                <a href="#contact" class="px-8 py-3 text-lg font-semibold text-cyan-400 border border-cyan-400 rounded-xl hover:bg-cyan-900 transition duration-300 transform hover:scale-105">
+                    Get In Touch 
+                </a>
+            </div>
+        </section>
+
+        <!-- PROJECTS / CASE STUDIES SECTION -->
+        <section id="projects" class="py-16 sm:py-24 border-t border-gray-800">
+            <h2 class="text-4xl font-bold text-center mb-16">Selected Case Studies</h2>
+            
+            <div class="space-y-20">
+                
+                <!-- Project 1: SEO Strategy -->
+                <article class="bg-gray-800 p-6 sm:p-10 rounded-2xl shadow-2xl transition duration-500 hover:shadow-cyan-500/30">
+                    <span class="text-sm font-semibold uppercase tracking-widest text-teal-400">SEO & Content Strategy</span>
+                    <h3 class="text-3xl sm:text-4xl font-extrabold mt-2 mb-4">Scaling Organic Traffic by 250% for FinTech Startup</h3>
+                    <p class="text-gray-400 mb-6 max-w-4xl">
+                        A Series A FinTech client needed to reduce their reliance on paid advertising. I developed and executed a high-impact, data-backed content strategy focused on high-intent long-tail keywords.
+                    </p>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8 text-center">
+                        <div class="p-4 bg-gray-900 rounded-lg">
+                            <p class="text-4xl font-bold text-cyan-400">+250%</p>
+                            <p class="text-gray-400">Organic Traffic (6 months)</p>
+                        </div>
+                        <div class="p-4 bg-gray-900 rounded-lg">
+                            <p class="text-4xl font-bold text-cyan-400">#1 Spot</p>
+                            <p class="text-gray-400">For 15 high-value keywords</p>
+                        </div>
+                        <div class="p-4 bg-gray-900 rounded-lg">
+                            <p class="text-4xl font-bold text-cyan-400">3.5X</p>
+                            <p class="text-gray-400">Lead Conversion Rate from Blog</p>
+                        </div>
+                    </div>
+                    <a href="#" class="inline-flex items-center text-cyan-400 font-semibold hover:underline">
+                        Read Full Case Study (Mock Link)
+                        <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                    </a>
+                </article>
+
+                <!-- Project 2: Paid Media Campaign -->
+                <article class="bg-gray-800 p-6 sm:p-10 rounded-2xl shadow-2xl transition duration-500 hover:shadow-teal-500/30">
+                    <span class="text-sm font-semibold uppercase tracking-widest text-cyan-400">Performance Marketing (PPC)</span>
+                    <h3 class="text-3xl sm:text-4xl font-extrabold mt-2 mb-4">Reducing CPA by 40% Across Google & Facebook Ads</h3>
+                    <p class="text-gray-400 mb-6 max-w-4xl">
+                        Managed a $50k/month ad spend for an E-commerce brand. I restructured the campaign architecture, implemented advanced audience segmentation, and deployed dynamic creative optimization (DCO).
+                    </p>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8 text-center">
+                        <div class="p-4 bg-gray-900 rounded-lg">
+                            <p class="text-4xl font-bold text-teal-400">-40%</p>
+                            <p class="text-gray-400">Cost Per Acquisition (CPA)</p>
+                        </div>
+                        <div class="p-4 bg-gray-900 rounded-lg">
+                            <p class="text-4xl font-bold text-teal-400">2.1X</p>
+                            <p class="text-gray-400">Return on Ad Spend (ROAS)</p>
+                        </div>
+                        <div class="p-4 bg-gray-900 rounded-lg">
+                            <p class="text-4xl font-bold text-teal-400">92%</p>
+                            <p class="text-gray-400">Budget Efficiency (Pacing)</p>
+                        </div>
+                    </div>
+                    <a href="#" class="inline-flex items-center text-teal-400 font-semibold hover:underline">
+                        Read Full Case Study (Mock Link)
+                        <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                    </a>
+                </article>
+
+                <!-- Project 3: Email Automation -->
+                <article class="bg-gray-800 p-6 sm:p-10 rounded-2xl shadow-2xl transition duration-500 hover:shadow-cyan-500/30">
+                    <span class="text-sm font-semibold uppercase tracking-widest text-teal-400">Marketing Automation & CRM</span>
+                    <h3 class="text-3xl sm:text-4xl font-extrabold mt-2 mb-4">Implementing 5-Part Nurture Flow to Boost Customer LTV</h3>
+                    <p class="text-gray-400 mb-6 max-w-4xl">
+                        Designed and deployed an automated, personalized email sequence for a B2B SaaS platform, moving leads from MQL to SQL efficiently and increasing customer retention.
+                    </p>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8 text-center">
+                        <div class="p-4 bg-gray-900 rounded-lg">
+                            <p class="text-4xl font-bold text-cyan-400">+18%</p>
+                            <p class="text-gray-400">Customer Lifetime Value (LTV)</p>
+                        </div>
+                        <div class="p-4 bg-gray-900 rounded-lg">
+                            <p class="text-4xl font-bold text-cyan-400">45%</p>
+                            <p class="text-gray-400">Average Email Open Rate</p>
+                        </div>
+                        <div class="p-4 bg-gray-900 rounded-lg">
+                            <p class="text-4xl font-bold text-cyan-400">12 Days</p>
+                            <p class="text-gray-400">Reduction in Sales Cycle</p>
+                        </div>
+                    </div>
+                    <a href="#" class="inline-flex items-center text-cyan-400 font-semibold hover:underline">
+                        Read Full Case Study (Mock Link)
+                        <svg class="ml-2 w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about" class="py-16 sm:py-24 border-t border-gray-800">
+            <div class="max-w-4xl mx-auto">
+                <span class="text-sm font-semibold uppercase tracking-widest text-cyan-400">Who I Am</span>
+                <h2 class="text-4xl font-bold mt-2 mb-6">A Data-Driven Marketer with a Founder's Mindset</h2>
+                
+                <p class="text-lg text-gray-300 mb-6 leading-relaxed">
+                    I believe marketing isn't just about beautiful campaigns; it's about measurable impact. With 7 years of experience in B2B SaaS and E-commerce, my approach integrates technical SEO, full-stack advertising, and behavioral science to build strategies that are both scalable and sustainable.
+                </p>
+                
+                <p class="text-lg text-gray-300 mb-6 leading-relaxed">
+                    My background includes hands-on experience in leading remote teams, managing 6-figure monthly budgets, and working directly with product development to ensure market fit. When I'm not optimizing pivot tables, I'm probably cycling or mentoring new professionals in the field.
+                </p>
+
+                <a href="#contact" class="inline-block px-6 py-2 mt-4 bg-teal-600 text-white font-medium rounded-lg hover:bg-teal-500 transition duration-300 shadow-lg">
+                    See How I Can Help Your Team
+                </a>
+            </div>
+        </section>
+
+        <!-- SKILLS / EXPERTISE SECTION -->
+        <section id="skills" class="py-16 sm:py-24 border-t border-gray-800">
+            <span class="text-sm font-semibold uppercase tracking-widest text-cyan-400">The Toolbox</span>
+            <h2 class="text-4xl font-bold mt-2 mb-10">Core Skills & Platforms</h2>
+            
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-6">
+                
+                <!-- Skill Card Template -->
+                <div class="p-5 bg-gray-800 rounded-xl text-center shadow-lg hover:bg-gray-700 transition duration-300">
+                    <p class="text-2xl font-bold text-cyan-400 mb-1">PPC/SEM</p>
+                    <p class="text-sm text-gray-400">Google Ads, Bing</p>
+                </div>
+                
+                <div class="p-5 bg-gray-800 rounded-xl text-center shadow-lg hover:bg-gray-700 transition duration-300">
+                    <p class="text-2xl font-bold text-cyan-400 mb-1">SEO</p>
+                    <p class="text-sm text-gray-400">Ahrefs, Moz, GSC</p>
+                </div>
+
+                <div class="p-5 bg-gray-800 rounded-xl text-center shadow-lg hover:bg-gray-700 transition duration-300">
+                    <p class="text-2xl font-bold text-cyan-400 mb-1">Analytics</p>
+                    <p class="text-sm text-gray-400">GA4, BigQuery, GTM</p>
+                </div>
+
+                <div class="p-5 bg-gray-800 rounded-xl text-center shadow-lg hover:bg-gray-700 transition duration-300">
+                    <p class="text-2xl font-bold text-cyan-400 mb-1">Social Ads</p>
+                    <p class="text-sm text-gray-400">Meta, LinkedIn, TikTok</p>
+                </div>
+
+                <div class="p-5 bg-gray-800 rounded-xl text-center shadow-lg hover:bg-gray-700 transition duration-300">
+                    <p class="text-2xl font-bold text-cyan-400 mb-1">Automation</p>
+                    <p class="text-sm text-gray-400">HubSpot, Mailchimp</p>
+                </div>
+
+                <div class="p-5 bg-gray-800 rounded-xl text-center shadow-lg hover:bg-gray-700 transition duration-300">
+                    <p class="text-2xl font-bold text-cyan-400 mb-1">Reporting</p>
+                    <p class="text-sm text-gray-400">Data Studio, Excel</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section id="contact" class="py-16 sm:py-24 border-t border-gray-800">
+            <div class="max-w-3xl mx-auto bg-gray-800 p-8 sm:p-12 rounded-2xl shadow-2xl text-center">
+                <span class="text-sm font-semibold uppercase tracking-widest text-teal-400">Let's Talk Results</span>
+                <h2 class="text-4xl font-bold mt-2 mb-6">Ready to Build Your Next High-Impact Strategy?</h2>
+                <p class="text-lg text-gray-400 mb-8">
+                    Whether you need a campaign audit, a full strategy overhaul, or just want to chat about the latest in GA4, I'm ready to connect.
+                </p>
+                
+                <!-- NEW: GEMINI-POWERED STRATEGY TOOL -->
+                <div class="mb-12 p-6 bg-gray-900 rounded-xl border border-cyan-700 shadow-xl">
+                    <h3 class="text-2xl font-bold text-cyan-400 mb-4">✨ Instant Strategy Audit</h3>
+                    <p class="text-gray-400 mb-4">
+                        Briefly describe your current biggest marketing challenge or goal, and get three immediate, high-impact suggestions from the AI.
+                    </p>
+                    <textarea id="challenge-input" placeholder="Example: 'My social ad CPA is too high, and conversions are dropping.'" rows="3" class="w-full p-3 rounded-lg bg-gray-700 border border-gray-600 focus:ring-cyan-500 focus:border-cyan-500 text-white placeholder-gray-400"></textarea>
+                    
+                    <button id="generate-strategy-button" class="w-full px-6 py-3 mt-4 bg-teal-600 text-white font-semibold rounded-lg hover:bg-teal-500 transition duration-300 shadow-md flex items-center justify-center space-x-2">
+                        <span>Generate Strategy Suggestions ✨</span>
+                        <div id="strategy-loading" class="hidden w-5 h-5 border-2 border-white border-t-transparent rounded-full animate-spin"></div>
+                    </button>
+                    
+                    <div id="strategy-output" class="mt-6 p-4 text-left bg-gray-700 rounded-lg hidden">
+                        <p class="text-teal-400 font-semibold mb-2">AI-Generated Insights:</p>
+                        <div id="strategy-content" class="text-gray-200 whitespace-pre-wrap"></div>
+                    </div>
+                    <div id="strategy-error" class="mt-4 text-red-400 text-sm hidden"></div>
+                </div>
+                <!-- END NEW TOOL -->
+
+                <h3 class="text-2xl font-bold border-t border-gray-700 pt-8 mb-6">Or, Send a Direct Message:</h3>
+                
+                <form id="contact-form" class="space-y-4">
+                    <input type="text" placeholder="Your Name" required class="w-full p-3 rounded-lg bg-gray-700 border border-gray-600 focus:ring-cyan-500 focus:border-cyan-500 text-white placeholder-gray-400">
+                    <input type="email" placeholder="Your Email" required class="w-full p-3 rounded-lg bg-gray-700 border border-gray-600 focus:ring-cyan-500 focus:border-cyan-500 text-white placeholder-gray-400">
+                    <textarea placeholder="Tell me about your project or role" required rows="4" class="w-full p-3 rounded-lg bg-gray-700 border border-gray-600 focus:ring-cyan-500 focus:border-cyan-500 text-white placeholder-gray-400"></textarea>
+                    
+                    <button type="submit" class="w-full px-6 py-3 bg-cyan-600 text-white font-semibold rounded-lg hover:bg-cyan-500 transition duration-300 shadow-md">
+                        Send Message
+                    </button>
+                    
+                    <div id="status-message" class="mt-4 text-center text-sm font-medium hidden"></div>
+                </form>
+
+                <div class="mt-8 pt-6 border-t border-gray-700">
+                    <p class="text-gray-400">Or reach me directly:</p>
+                    <p class="mt-2 text-xl font-medium text-cyan-400">anuveddigital@gmail.com</p>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 border-t border-gray-800 mt-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 text-center text-gray-500 text-sm">
+            &copy; 2025 [Your Name]. All rights reserved. | Crafted with Tailwind CSS and a focus on impact.
+        </div>
+    </footer>
+
+
+    <!-- JAVASCRIPT FOR INTERACTIVITY -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const navLinks = mobileMenu.querySelectorAll('a');
+            const contactForm = document.getElementById('contact-form');
+            const statusMessage = document.getElementById('status-message');
+
+            // NEW: Gemini API elements
+            const challengeInput = document.getElementById('challenge-input');
+            const generateButton = document.getElementById('generate-strategy-button');
+            const strategyOutput = document.getElementById('strategy-output');
+            const strategyContent = document.getElementById('strategy-content');
+            const strategyLoading = document.getElementById('strategy-loading');
+            const strategyError = document.getElementById('strategy-error');
+            
+            // --- GEMINI API UTILITIES ---
+            const apiKey = "";
+            const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-09-2025:generateContent?key=${apiKey}`;
+
+            // Helper for exponential backoff retry logic
+            async function fetchWithBackoff(url, options, retries = 3, delay = 1000) {
+                try {
+                    let response = await fetch(url, options);
+                    if (response.status === 429 && retries > 0) {
+                        console.log(`Rate limit exceeded. Retrying in ${delay / 1000}s...`);
+                        await new Promise(resolve => setTimeout(resolve, delay));
+                        return fetchWithBackoff(url, options, retries - 1, delay * 2);
+                    }
+                    if (!response.ok) {
+                        throw new Error(`HTTP error! status: ${response.status}`);
+                    }
+                    return response;
+                } catch (error) {
+                    if (retries > 0) {
+                        console.log(`Fetch failed. Retrying in ${delay / 1000}s...`);
+                        await new Promise(resolve => setTimeout(resolve, delay));
+                        return fetchWithBackoff(url, options, retries - 1, delay * 2);
+                    }
+                    throw error;
+                }
+            }
+            
+            async function generateStrategy() {
+                const userQuery = challengeInput.value.trim();
+                
+                if (!userQuery) {
+                    strategyError.textContent = 'Please describe your marketing challenge first.';
+                    strategyError.classList.remove('hidden');
+                    strategyOutput.classList.add('hidden');
+                    return;
+                }
+
+                // UI setup for loading
+                strategyError.classList.add('hidden');
+                strategyOutput.classList.add('hidden');
+                strategyContent.textContent = '';
+                strategyLoading.classList.remove('hidden');
+                generateButton.disabled = true;
+                
+                // System Instruction to guide the model's persona and output format
+                const systemPrompt = "You are a concise, world-class marketing consultant specializing in growth and data analysis. Based on the user's input, quickly suggest 3 high-impact, actionable next steps or focus areas for their marketing strategy. Your response must be formatted strictly as a numbered list of three points, using markdown formatting. Do not include introductory phrases, just start directly with '1.'.";
+
+                const payload = {
+                    contents: [{ parts: [{ text: userQuery }] }],
+                    systemInstruction: { parts: [{ text: systemPrompt }] },
+                };
+
+                try {
+                    const response = await fetchWithBackoff(apiUrl, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+                    
+                    const result = await response.json();
+                    const generatedText = result.candidates?.[0]?.content?.parts?.[0]?.text;
+
+                    if (generatedText) {
+                        // Replace newlines with <br> for HTML display
+                        strategyContent.innerHTML = generatedText.replace(/\n/g, '<br>'); 
+                        strategyOutput.classList.remove('hidden');
+                    } else {
+                        throw new Error('No content generated by the AI.');
+                    }
+
+                } catch (error) {
+                    console.error('Gemini API Error:', error);
+                    strategyError.textContent = `Error generating strategy: ${error.message}. Please check the console for details.`;
+                    strategyError.classList.remove('hidden');
+                } finally {
+                    strategyLoading.classList.add('hidden');
+                    generateButton.disabled = false;
+                }
+            }
+            
+            // 1. Mobile Menu Toggle (Variables already declared at the top of the function)
+            
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // Close mobile menu when a link is clicked
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+
+            // 2. Simple Form Submission Simulation
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                
+                statusMessage.classList.remove('hidden', 'text-red-400', 'text-green-400');
+                statusMessage.classList.add('text-cyan-400');
+                statusMessage.textContent = 'Sending message...';
+
+                // Simulate network delay
+                setTimeout(() => {
+                    const success = Math.random() > 0.1; // 90% chance of success
+                    
+                    if (success) {
+                        statusMessage.classList.remove('text-cyan-400');
+                        statusMessage.classList.add('text-green-400');
+                        statusMessage.textContent = 'Thank you! Your message has been sent successfully.';
+                        contactForm.reset();
+                    } else {
+                        statusMessage.classList.remove('text-cyan-400');
+                        statusMessage.classList.add('text-red-400');
+                        statusMessage.textContent = 'Sorry, there was an error sending your message. Please try again or email directly.';
+                    }
+                }, 1500);
+            });
+            
+            // 3. Strategy Generator Button Click
+            generateButton.addEventListener('click', generateStrategy);
+        });
+    </script>
+
+</body>
+</html>
